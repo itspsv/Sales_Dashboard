@@ -17,7 +17,7 @@ The dashboard focuses on answering the following business questions:
 
 ## Dashboard Preview
 
-![Sales Dashboard](images/sales-dashboard.png)
+![Sales Dashboard](Sales_Dashboard.png)
 
 ---
 
